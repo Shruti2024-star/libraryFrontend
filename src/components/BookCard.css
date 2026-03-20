@@ -1,0 +1,12 @@
+.book-card-img {  
+  object-fit: cover;
+}
+
+.book-card {
+  height: 50% !important; 
+  transition: transform 0.2s ease;
+}
+
+.book-card:hover {
+  transform: scale(1.03);
+}
