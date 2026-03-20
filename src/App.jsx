@@ -6,7 +6,7 @@ import "./App.css";
 
 import Login from "./Pages/Login";
 import Signup from "./Pages/Signup";
-import Dashboard from "./Pages/Dashboard";
+import Dashboard from "./Pages/DashBoard";
 import OAuthSuccess from "./Pages/OAuthSuccess";
 import ProtectedRoute from "./components/ProtectedRoute";
 
