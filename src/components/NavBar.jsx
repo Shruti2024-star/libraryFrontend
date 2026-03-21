@@ -147,7 +147,7 @@ function Navbar() {
             {/* AUTH */}
             {isAuthenticated ? (
               <>
-                <p>Welcome {user?.name || "User"}</p>
+
                 <button
                   className="btn btn-danger w-100"
                   onClick={handleLogout}
